@@ -1,1 +1,0 @@
-vGo guide in English
