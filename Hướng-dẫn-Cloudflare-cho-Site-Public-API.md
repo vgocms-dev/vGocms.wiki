@@ -28,7 +28,7 @@
 - Bật proxy (đám mây cam) cho bản ghi trỏ tới origin API / site.
 - **SSL/TLS** — chế độ **Full (strict)** nếu origin có chứng chỉ hợp lệ; tránh Full đơn thuần nếu origin là HTTP không an toàn lâu dài.
 - **Minimum TLS** — nên từ 1.2 trở lên (1.3 nếu stack origin hỗ trợ).
-- **HSTS** — có thể bật ở Cloudflare; lưu ý ứng dụng cũng set header bảo mật (ví dụ CSP) trong `middlewares/security.go`, không trùng cấu hình gây khó debug.
+- **HSTS** — có thể bật ở Cloudflare; Nếu lỗi thì tắt.
 
 ## 3. WAF (Web Application Firewall)
 
